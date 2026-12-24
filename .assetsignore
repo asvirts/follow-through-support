@@ -1,5 +1,8 @@
 .git/
 .git
+.wrangler/
+.wrangler
+.gitignore
 .nojekyll
 .assetsignore
 wrangler.jsonc
